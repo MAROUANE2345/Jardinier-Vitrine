@@ -2,48 +2,12 @@ import React from "react";
 import JardinierCard from "./Card";
 
 const jardiniers = [
-  {
-    name: "Ahmed Benali",
-    city: "Casablanca",
-    availability: "6h / jour",
-    service: "Entretien de jardin",
-    price: 150,
-  },
-  {
-    name: "Youssef El Amrani",
-    city: "Rabat",
-    availability: "5h / jour",
-    service: "Tonte de pelouse",
-    price: 120,
-  },
-  {
-    name: "Khalid Mansouri",
-    city: "Marrakech",
-    availability: "7h / jour",
-    service: "Aménagement paysager",
-    price: 200,
-  },
-  {
-    name: "Omar Fassi",
-    city: "Tanger",
-    availability: "4h / jour",
-    service: "Taille de haies",
-    price: 110,
-  },
-  {
-    name: "Hamza Naciri",
-    city: "Agadir",
-    availability: "6h / jour",
-    service: "Arrosage & entretien",
-    price: 130,
-  },
-  {
-    name: "Rachid Ait Ali",
-    city: "Fès",
-    availability: "8h / jour",
-    service: "Nettoyage de jardin",
-    price: 140,
-  },
+  { name: "Ahmed Benali", city: "Casablanca", availability: "6h / jour", service: "Entretien de jardin", price: 150 },
+  { name: "Youssef El Amrani", city: "Rabat", availability: "5h / jour", service: "Tonte de pelouse", price: 120 },
+  { name: "Khalid Mansouri", city: "Marrakech", availability: "7h / jour", service: "Aménagement paysager", price: 200 },
+  { name: "Omar Fassi", city: "Tanger", availability: "4h / jour", service: "Taille de haies", price: 110 },
+  { name: "Hamza Naciri", city: "Agadir", availability: "6h / jour", service: "Arrosage & entretien", price: 130 },
+  { name: "Rachid Ait Ali", city: "Fès", availability: "8h / jour", service: "Nettoyage de jardin", price: 140 },
 ];
 
 const ServicesPage = () => {
@@ -68,7 +32,7 @@ const ServicesPage = () => {
         </div>
 
         {/* Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 max-w-7xl mx-auto justify-items-center">
           {jardiniers.map((jardinier, index) => (
             <JardinierCard
               key={index}
